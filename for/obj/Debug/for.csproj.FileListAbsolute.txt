@@ -1,0 +1,11 @@
+C:\Users\user\source\repos\for\for\obj\Debug\for.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\for\for\obj\Debug\for.Form1.resources
+C:\Users\user\source\repos\for\for\obj\Debug\for.Properties.Resources.resources
+C:\Users\user\source\repos\for\for\obj\Debug\for.csproj.GenerateResource.cache
+C:\Users\user\source\repos\for\for\obj\Debug\for.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\for\for\bin\Debug\@for.exe.config
+C:\Users\user\source\repos\for\for\bin\Debug\@for.exe
+C:\Users\user\source\repos\for\for\bin\Debug\@for.pdb
+C:\Users\user\source\repos\for\for\obj\Debug\@for.exe
+C:\Users\user\source\repos\for\for\obj\Debug\@for.pdb
+C:\Users\user\source\repos\for\for\obj\Debug\@for.exe.config
